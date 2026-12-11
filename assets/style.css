@@ -1,0 +1,104 @@
+:root {
+  --espresso: #3e1d0b;
+  --cocoa: #6e3612;
+  --cocoa-light: #8a4a1c;
+  --amber: #fdb73e;
+  --amber-soft: #ffd27a;
+  --ember: #d23b2a;
+  --on-dark: #fff3e0;
+  --radius: 32px;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--espresso); color: var(--on-dark); }
+body { font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.45; }
+a { color: var(--amber); }
+.wrap { max-width: 760px; margin: 0 auto; padding: 18px 20px 60px; }
+
+/* Cabecera */
+.top { display: flex; align-items: center; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid rgba(253, 183, 62, .35); }
+.top img { width: 44px; height: 44px; border-radius: 10px; }
+.brand small { display: block; color: var(--amber); opacity: .85; font-size: 10px; font-weight: 700; letter-spacing: .16em; }
+.brand strong { color: var(--amber); font-size: 19px; font-style: italic; font-weight: 800; }
+.hello { margin: 26px 0 18px; }
+.hello p { margin: 0; font-size: 22px; font-weight: 600; color: #fff; }
+.hello h1 { margin: 0; font-size: clamp(28px, 7vw, 40px); line-height: 1.12; color: #fff; font-weight: 800; }
+
+/* Restaurante */
+.place { display: flex; align-items: center; gap: 14px; background: var(--amber); color: var(--espresso); border-radius: var(--radius); padding: 16px 20px; }
+.place .ico { font-size: 30px; }
+.place b { display: block; font-size: 18px; }
+.place span { font-size: 13px; }
+.place a.call { margin-left: auto; background: var(--espresso); color: var(--amber); text-decoration: none; border-radius: 999px; padding: 9px 18px; font-weight: 600; white-space: nowrap; }
+.intro { margin: 14px 4px 0; opacity: .85; }
+
+/* Buscador */
+.search { width: 100%; margin: 18px 0 6px; padding: 14px 22px; border-radius: 999px; border: 1px solid rgba(253, 183, 62, .55); background: transparent; color: var(--on-dark); font: inherit; outline: none; }
+.search::placeholder { color: rgba(255, 243, 224, .7); }
+.search:focus { border-color: var(--amber); }
+
+/* Panel destacados */
+.panel { background: var(--cocoa); border-radius: 40px; padding: 22px 0 22px; margin-top: 20px; }
+.panel h2 { margin: 0 28px 14px; color: #fff; font-weight: 600; }
+.carousel { display: flex; gap: 14px; overflow-x: auto; padding: 0 18px 6px; scroll-snap-type: x mandatory; }
+.feature { flex: 0 0 min(300px, 78vw); min-height: 210px; position: relative; background: var(--amber); color: var(--espresso); border-radius: 36px; padding: 18px 20px; overflow: hidden; scroll-snap-align: start; cursor: pointer; border: 0; text-align: left; font: inherit; }
+.feature .art { position: absolute; right: -16px; top: 16px; width: 48%; aspect-ratio: 1; border-radius: 50%; background: var(--espresso) center / cover no-repeat; box-shadow: 0 10px 18px rgba(0, 0, 0, .25); display: grid; place-items: center; font-size: 44px; }
+.feature .stars { color: #fff; letter-spacing: 2px; margin-top: 52px; }
+.feature b { display: block; max-width: 55%; font-size: 19px; font-weight: 600; text-transform: uppercase; line-height: 1.1; }
+.feature span { display: block; max-width: 55%; font-size: 12px; text-transform: uppercase; }
+.feature .pill { text-transform: none; max-width: none; display: inline-block; font-size: 14px; }
+.pill { display: inline-block; margin-top: 10px; background: #fff; color: var(--espresso); border-radius: 999px; padding: 8px 20px; font-weight: 600; font-size: 14px; border: 1px solid rgba(253, 183, 62, .6); }
+
+/* Categorías */
+.chips { display: flex; gap: 8px; overflow-x: auto; margin: 18px 0 4px; padding-bottom: 4px; }
+.chip { flex: none; border: 0; border-radius: 999px; padding: 9px 18px; background: var(--cocoa); color: var(--amber-soft); font: inherit; font-weight: 600; cursor: pointer; }
+.chip.on { background: var(--amber); color: var(--espresso); }
+
+/* Lista de platos */
+.section { border-top: 1px solid rgba(253, 183, 62, .35); margin-top: 22px; padding-top: 14px; }
+.section h3 { margin: 0 0 8px; color: #fff; font-size: 21px; font-weight: 600; }
+.row { display: flex; align-items: center; gap: 16px; padding: 7px 0; cursor: pointer; background: none; border: 0; width: 100%; text-align: left; color: inherit; font: inherit; }
+.row .thumb { flex: none; width: 84px; height: 84px; border-radius: 28px; background: var(--cocoa-light) center / cover no-repeat; display: grid; place-items: center; font-size: 34px; }
+.row .txt { flex: 1; min-width: 0; }
+.row .txt b { display: block; color: var(--amber); font-size: 16px; font-weight: 600; text-transform: uppercase; }
+.row .txt span { display: block; color: var(--amber-soft); font-size: 13px; opacity: .9; }
+.row .price { flex: none; background: #fff; color: var(--espresso); border-radius: 999px; padding: 7px 14px; font-weight: 700; font-size: 14px; }
+.badge { display: inline-block; background: var(--ember); color: #fff; border-radius: 999px; padding: 1px 8px; font-size: 11px; font-weight: 700; margin-bottom: 3px; }
+.row .txt span.badge { display: inline-block; color: #fff; opacity: 1; font-size: 11px; }
+.out { opacity: .55; }
+
+/* Anuncios */
+.news { background: var(--cocoa); border-radius: 28px; padding: 16px; margin: 10px 0; display: flex; gap: 14px; }
+.news.urgent { outline: 1.6px solid var(--ember); }
+.news .ic { flex: none; width: 50px; height: 50px; border-radius: 18px; background: var(--amber); display: grid; place-items: center; font-size: 22px; }
+.news.urgent .ic { background: var(--ember); }
+.news small { color: var(--amber); font-weight: 700; }
+.news b { display: block; color: #fff; font-size: 16px; margin: 2px 0; }
+.news p { margin: 0; opacity: .85; white-space: pre-line; }
+
+/* Ficha de plato */
+dialog { border: 0; border-radius: 32px 32px 0 0; padding: 0; width: min(760px, 100%); max-height: 90vh; margin: auto auto 0; background: var(--espresso); color: var(--on-dark); }
+dialog::backdrop { background: rgba(0, 0, 0, .55); }
+.sheet { padding: 22px 22px 30px; text-align: center; }
+.sheet .art { width: 190px; height: 190px; margin: 0 auto 16px; border-radius: 50%; background: var(--amber) center / cover no-repeat; display: grid; place-items: center; font-size: 70px; }
+.sheet h2 { color: var(--amber); text-transform: uppercase; margin: 6px 0 2px; }
+.sheet .big { display: inline-block; background: var(--amber); color: var(--espresso); border-radius: 999px; padding: 10px 26px; font-size: 20px; font-weight: 800; margin-top: 16px; }
+.sheet .tags { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-top: 14px; }
+.sheet .tags span { background: var(--cocoa); color: var(--amber-soft); border-radius: 999px; padding: 4px 10px; font-size: 12px; }
+.sheet .close { margin-top: 20px; background: #fff; color: var(--espresso); border: 0; border-radius: 999px; padding: 10px 26px; font: inherit; font-weight: 600; cursor: pointer; }
+
+/* Listado de restaurantes */
+.place-row { display: flex; align-items: center; gap: 16px; text-decoration: none; color: inherit; padding: 8px 0; }
+.place-row .thumb { flex: none; width: 84px; height: 84px; border-radius: 28px; background: var(--cocoa-light); display: grid; place-items: center; font-size: 34px; }
+.place-row b { display: block; color: var(--amber); font-size: 17px; text-transform: uppercase; }
+.place-row span { color: var(--amber-soft); font-size: 13px; }
+.place-row .pill { margin: 0 0 0 auto; }
+
+.empty, .error { text-align: center; padding: 40px 10px; opacity: .85; }
+.error { color: var(--amber-soft); }
+.legal { color: var(--on-dark); }
+.legal h1 { color: #fff; }
+.legal h2 { color: var(--amber); margin-top: 28px; }
+.legal table { border-collapse: collapse; width: 100%; }
+.legal td, .legal th { border: 1px solid var(--cocoa); padding: 8px; text-align: left; vertical-align: top; }
+footer { margin-top: 40px; text-align: center; font-size: 12px; opacity: .7; }
+footer a { margin: 0 8px; }
